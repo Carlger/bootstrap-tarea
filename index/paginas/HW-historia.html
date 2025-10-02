@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea</title>
+    <link rel="stylesheet" href="../estructura.css">
+    <link rel="stylesheet" href="../../bt/css/bootstrap.min.css">
+</head>
+
+<body>
+    <div class="padre" class="container-fluid">
+        <div class="menu" class="container-fluid">
+            <nav class="navbar navbar-expand-lg bg-light"> <!-- barra de navegacion -->
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="../../index.html">MENU PRINCIPAL</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="../../index.html">Principal</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Todos Santos
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="../paginas/Historia-ts.html">Historia</a></li>
+                                    <li><a class="dropdown-item" href="../paginas/Costumbres-ts.html">Costumbres</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="../paginas/Gastronomia-ts.html">Gastronomia</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Halloween
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="../paginas/HW-historia.html">Historia</a></li>
+                                    <li><a class="dropdown-item" href="../paginas/HW-costumbres.html">Costumbres</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="../paginas/HW-gastronomia.html">Gastronomia</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="../paginas/Contactos.html">Contactos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="contenido" class="container-fluid">
+            <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">Historia</button>
+
+            <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+                aria-labelledby="offcanvasWithBothOptionsLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">historia de halloween</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <p>Halloween se originó en el antiguo festival celta de Samhain, que se celebraba en el Reino Unido 
+                        e Irlanda hace más de 2,000 años para marcar el final del verano y la cosecha, creyendo que era un
+                         momento en que el velo entre los vivos y los muertos se adelgazaba. La celebración incluía hogueras
+                          y disfraces para ahuyentar a los espíritus, y la Iglesia Católica luego incorporó estas tradiciones
+                           con la fiesta de Todos los Santos, cuyo nombre se corrompió a "Halloween". Con el tiempo, la festividad
+                            evolucionó y se integró con tradiciones traídas a América por inmigrantes irlandeses, resultando en la
+                             práctica moderna de "truco o trato" y disfraces para pedir dulces. </p>
+                </div>
+            </div>
+        </div>
+        <div class="ads" class="container-fluid">
+            <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="Imagenes halloween y todos santos/haloads1.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Imagenes halloween y todos santos/haloads2.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Imagenes halloween y todos santos/haloads3.jpg" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="pie" class="container-fluid">
+            <b>
+                Realizado por: Carlos German Condori Condori 2025
+            </b>
+        </div>
+    </div>
+
+    <script src="../../bt/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
